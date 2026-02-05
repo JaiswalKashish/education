@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { font-family: Inter, system-ui, sans-serif; }
+.card { @apply bg-white rounded-2xl shadow-md p-4; }
+.big-btn { @apply px-5 py-3 rounded-xl text-white font-semibold hover:scale-[1.02] transition; }
